@@ -1,1 +1,15 @@
 
+{
+  "repo": "https://raw.githubusercontent.com/Emperorgolden/Golden-AnimePahe",
+  "modules": [
+    {
+      "id": "animepahe",
+      "name": "Golden AnimePahe",
+      "category": "anime",
+      "branch": "main",
+      "manifestUrl": "https://raw.githubusercontent.com/Emperorgolden/Golden-AnimePahe/main/animepahe/animepahe.json",
+      "sampleQuery": "naruto"
+    }
+  ]
+}
+
