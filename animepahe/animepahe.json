@@ -1,0 +1,24 @@
+
+{
+  "sourceName": "Golden AnimePahe",
+  "iconUrl": "https://animepahe.ng/favicon.ico",
+  "author": {
+    "name": "Golden",
+    "icon": "https://github.com/Emperorgolden.png",
+    "url": "https://github.com/Emperorgolden"
+  },
+  "description": "AnimePahe source for Sora-compatible apps.",
+  "version": "0.1.0",
+  "language": "English (SUB/DUB where available)",
+  "streamType": "HLS/MP4",
+  "quality": "Auto",
+  "baseUrl": "https://animepahe.ng/",
+  "searchBaseUrl": "https://animepahe.ng/api?m=search&l=8&q=%s",
+  "scriptUrl": "https://raw.githubusercontent.com/Emperorgolden/Golden-AnimePahe/main/animepahe/animepahe.js",
+  "type": "anime",
+  "asyncJS": true,
+  "softsub": true,
+  "downloadSupport": false,
+  "supportsAnymex": true,
+  "supportsSora": true
+}
